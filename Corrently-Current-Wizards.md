@@ -6,4 +6,7 @@ The main advantage of using Wizards is the simplicity and convenience they offer
 
 Additionally, the flexibility of Wizards allows for the support of a wide range of devices and manufacturers. With a manageable level of programming experience, users can create new Wizards tailored to specific devices. This opens up the possibility for future expansion and compatibility with a greater variety of devices within the Corrently Current ecosystem.
 
+In Corrently Current, the Wizards can be accessed through the "+" symbol located at the end of the data point list. This intuitive interface allows users to easily invoke the Wizards for device configuration.
+
 Overall, the role of Wizards is to simplify and streamline the device configuration process within Corrently Current, making it accessible to users with varying levels of technical expertise. They provide an efficient way to capture device-specific settings, automate the setup of data points, and enable broader device support through user-created Wizards.
+
